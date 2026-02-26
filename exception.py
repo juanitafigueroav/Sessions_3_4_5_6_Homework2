@@ -3,8 +3,8 @@ try:
     age = input(prompt2)
     #convert to int
     age=int(age)
-    print("you were born iin,", 2025 - age)
-    primt("nice knowing you")
+    print("you were born in,", 2025 - age)
+    print("nice knowing you")
     a=7/8
 except ValueError:
     print("sorry,", name, "but there is not a number")
